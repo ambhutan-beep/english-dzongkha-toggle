@@ -1,0 +1,19 @@
+{
+  "name": "english-dzongkha-toggle",
+  "version": "1.0.0",
+  "private": true,
+  "author": "SkyTech Developers Group (https://ambhutan.com)",
+  "homepage": "https://ambhutan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ambhutan-beep/english-dzongkha-toggle.git"
+  },
+  "type": "module",
+  "main": "src/index.js",
+  "peerDependencies": {
+    "i18next": ">=24",
+    "i18next-browser-languagedetector": ">=8",
+    "react": ">=18",
+    "react-i18next": ">=15"
+  }
+}
