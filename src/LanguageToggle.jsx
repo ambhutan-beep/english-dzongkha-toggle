@@ -1,3 +1,8 @@
+/**
+ * Developer: SkyTech Developers Group
+ * Website: https://ambhutan.com
+ */
+
 import { useTranslation } from 'react-i18next';
 import { setLanguage } from './i18n.js';
 import './language-toggle.css';
@@ -32,4 +37,3 @@ export default function LanguageToggle({ className = '' }) {
     </div>
   );
 }
-

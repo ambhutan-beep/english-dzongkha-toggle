@@ -1,3 +1,8 @@
+/*
+ * Developer: SkyTech Developers Group
+ * Website: https://ambhutan.com
+ */
+
 .language-toggle {
   display: inline-flex;
   align-items: center;
@@ -51,4 +56,3 @@ html[lang='dz'] body {
     font-size: 20px;
   }
 }
-

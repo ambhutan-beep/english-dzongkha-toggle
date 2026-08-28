@@ -1,3 +1,8 @@
+/**
+ * Developer: SkyTech Developers Group
+ * Website: https://ambhutan.com
+ */
+
 export const resources = {
   en: {
     translation: {
@@ -12,4 +17,3 @@ export const resources = {
     },
   },
 };
-

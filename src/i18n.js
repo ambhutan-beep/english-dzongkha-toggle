@@ -1,3 +1,8 @@
+/**
+ * Developer: SkyTech Developers Group
+ * Website: https://ambhutan.com
+ */
+
 import i18n from 'i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 import { initReactI18next } from 'react-i18next';
@@ -52,4 +57,3 @@ export async function toggleLanguage() {
 }
 
 export default i18n;
-
